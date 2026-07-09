@@ -2,7 +2,7 @@ import pandas as pd
 from mp_api.client import MPRester
 from pymatgen.core import Composition
 
-API_KEY = "P8uitYPBq6PICEOKA3ONdGF6a3cG63oh"
+API_KEY = "API_KEY"
 
 root = "C:/Users/computer/Downloads/aiProject"
 
